@@ -164,7 +164,7 @@ Tick `[x]` when done. Track totals in PROGRESS.md.
 - [x] 11.1 DevOps Engineer 📱💻
 - [x] 11.2 Cloud Engineer 📱💻
 - [x] 11.3 Cybersecurity Analyst 📱💻
-- [ ] 11.4 Site Reliability Engineer 📱💻
+- [x] 11.4 Site Reliability Engineer 📱💻
 - [x] 11.5 Fullstack Engineer 📱
 - [ ] 11.6 Network Engineer 📱💻
 - [x] 11.7 Final Project 📱

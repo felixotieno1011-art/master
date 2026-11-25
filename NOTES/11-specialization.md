@@ -315,3 +315,60 @@ Learned the 3 invisible steps of CI/CD and why automation prevents production fa
 - 7.14 (IaC) — Ansible.
 - 11.2 (Cloud) — the foundation.
 - 11.5 (Fullstack) — the code that gets deployed.
+
+## SRE Role — Error Budgets
+
+### The Problem
+Aiming for 100% uptime is a bad business decision. It is astronomically expensive, and it prevents the team from deploying new features because any change risks downtime.
+
+### The SRE Solution
+Set a target (SLO) like 99.9% uptime. This gives the team an **Error Budget** (43 minutes of downtime per month).
+
+### The Rules (Error Budget Policy)
+1. **Budget Healthy:** < 20 minutes downtime. Deploy new features fast.
+2. **Budget Low:** > 40 minutes downtime. Freeze deployments. Focus on stability.
+3. **Budget Exceeded:** > 43 minutes. Stop everything. Post-mortem (Incident Response).
+
+### The Math
+- 99.9% uptime = 43.8 minutes of downtime per month.
+- 99.99% uptime = 4.3 minutes of downtime per month (very expensive).
+
+### Lesson
+- 100% uptime is not the goal. Reliability is.
+- The Error Budget balances speed (new features) with stability (fixing bugs).
+- If the budget is gone, deployments stop.
+## 11.4 Site Reliability Engineer (SRE) — Phase B DONE ✅
+
+Learned why 100% uptime is a trap and how SREs use Error Budgets to balance speed and stability.
+
+### Core concepts
+- **SRE (Site Reliability Engineer):** The bridge between development and operations. They keep systems running reliably.
+- **SLI (Service Level Indicator):** The actual measurement (e.g., "99.92% uptime this month").
+- **SLO (Service Level Objective):** The internal target (e.g., "We aim for 99.9% uptime").
+- **SLA (Service Level Agreement):** The legal contract with the customer (e.g., "If we drop below 99.9%, you get a refund").
+- **Error Budget:** The acceptable amount of downtime before the team has to stop deploying new features.
+- **Error Budget Policy:** The rules for what happens when the budget is healthy vs. exhausted.
+- **The 3 Nines (99.9%):** ~43 minutes of downtime per month.
+- **The 4 Nines (99.99%):** ~4 minutes of downtime per month (expensive).
+
+### The drill (what I actually did)
+- Calculated that 99.9% uptime = 43 minutes of downtime per month.
+- Wrote an Error Budget Policy for the Blog with Auth project.
+- Decided that if 42 minutes are used, deployments freeze until stability improves.
+
+### Things I saw
+- 100% uptime is a trap. It stops the business from growing.
+- The Error Budget forces the business to choose between "new features" and "fixing bugs."
+- If the budget is empty, you stop deploying.
+
+### My own words (locked in)
+- 100% is too expensive.
+- Error budgets balance speed and stability.
+- If the budget is gone, postpone deployment.
+- SREs measure reliability with SLIs, SLOs, and SLAs.
+
+### Connection to other topics
+- 7.12 (Monitoring) — how to measure uptime.
+- 12.24 (Incident Response) — what to do when the budget is blown.
+- 11.1 (DevOps) — the pipeline.
+- 11.2 (Cloud) — the infrastructure.
