@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/felixotieno1011-art/master/issues"
   },
-  "homepage": "https://github.com/felixotieno1011-art/master#readme"
+  "homepage": "https://github.com/felixotieno1011-art/master#readme",
+  "dependencies": {
+    "lucide-react": "^1.80.0"
+  }
 }
