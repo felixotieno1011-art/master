@@ -372,3 +372,69 @@ Learned why 100% uptime is a trap and how SREs use Error Budgets to balance spee
 - 12.24 (Incident Response) — what to do when the budget is blown.
 - 11.1 (DevOps) — the pipeline.
 - 11.2 (Cloud) — the infrastructure.
+
+## Network Engineer Role Mapping
+
+### The Difference
+- **Network Engineer:** Physical devices (routers, switches, cables, BGP routing). On-prem or data center.
+- **Cloud Engineer:** Virtual networks (VPCs, route tables, security groups). Built with software.
+
+### How My Projects Map to the Job
+
+**Requirement: Manage IP addressing, subnets, and routing.**
+- My Evidence: Built a VPC and Subnet in MiniAWS (10.1.0.0/16 and 10.1.1.0/24). Understand CIDR notation and route tables.
+- Interview Pitch: "I understand subnets because I built them. I know how to provision a VPC from the CLI."
+
+**Requirement: Configure firewalls.**
+- My Evidence: 12.23 (Firewall Rules). Know how to block ports, allow specific IPs, and write stateless/stateful rules.
+- Interview Pitch: "I know how to write firewall rules to prevent unauthorized access."
+
+**Requirement: Monitor network performance.**
+- My Evidence: Built the Cloud-Native SIEM and Network Health Monitor. Can read logs and detect anomalies.
+- Interview Pitch: "I built a SIEM that ingests logs and detects brute-force attacks."
+
+**Requirement: Automate network tasks (Python/Ansible).**
+- My Evidence: Python for network data (2.15) and Ansible in the Honeypot Factory (7.15).
+- Interview Pitch: "I automate network tasks. I write scripts to build multiple VPCs, not click buttons in the console."
+
+### Lesson
+- Network engineers manage physical devices. Cloud engineers manage virtual networks.
+- CLI automation is faster and safer than clicking in the console.
+- Infrastructure as Code means repeatable, scalable networks.
+
+## 11.6 Network Engineer — Phase B DONE ✅
+
+Mapped my networking labs (VPCs, firewalls, SIEM) to a Junior Network Engineer job description.
+Learned the difference between physical network engineering and cloud networking.
+
+### Core concepts
+- **Network Engineer:** Manages physical devices (routers, switches, firewalls) and protocols (BGP, OSPF).
+- **Cloud Engineer:** Manages virtual networks (VPCs, subnets, security groups) via APIs and code.
+- **CIDR Notation:** How IP ranges are defined (e.g., /16 vs /24).
+- **Subnetting:** Dividing a network into smaller segments.
+- **Firewall Rules:** Allowing or blocking traffic based on IP/port.
+- **Network Automation:** Using Python and Ansible to configure networks instead of doing it manually.
+
+### The drill (what I actually did)
+- Mapped MiniAWS VPC creation to "Manage IP addressing and routing."
+- Mapped 12.23 (Firewall Rules) to "Configure firewalls."
+- Mapped the Cloud-Native SIEM to "Monitor network performance."
+- Mapped Python/Ansible to "Automate network tasks."
+
+### Things I saw
+- Network engineers work with hardware. Cloud engineers work with software.
+- CLI automation is faster and prevents human error.
+- Building 10 VPCs by hand is slow; scripting it takes seconds.
+
+### My own words (locked in)
+- Network engineers deal with devices; cloud engineers deal with online computers.
+- CLI is fast and can build multiple VPCs instantly.
+- Automation prevents mistakes.
+- Firewalls are just rules; you have to know which traffic to allow and block.
+
+### Connection to other topics
+- Part 2 (Networking) — the OSI model and protocols.
+- 2.15 (Network Automation) — Python and Ansible.
+- 11.2 (Cloud Engineer) — the virtual side.
+- 12.23 (Firewall Rules) — the security side.
+- 12.21 (IDS/IPS) — network monitoring.
