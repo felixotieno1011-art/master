@@ -1,0 +1,193 @@
+[2026-09-26 11:31:01] Target: 8.8.8.8 -> Avg Time: 6.849ms
+[2026-09-26 11:31:01] Target: google.com -> Avg Time: 8.847ms
+--------------------------------------------------
+===== 2026-09-26 11:50:59 =====
+Ping to 8.8.8.8: 71.244 ms avg
+Ping to google.com: 692.401 ms avg
+Difference: 621.1569999999999 ms (DNS overhead)
+
+===== 2026-09-26 11:51:16 =====
+Ping to 8.8.8.8: 72.385 ms avg
+Ping to google.com: 188.593 ms avg
+Difference: 116.20799999999998 ms (DNS overhead)
+
+===== 2026-09-26 11:51:34 =====
+Ping to 8.8.8.8: 69.102 ms avg
+Ping to google.com: 190.118 ms avg
+Difference: 121.01599999999999 ms (DNS overhead)
+
+===== 2026-09-26 11:51:53 =====
+Ping to 8.8.8.8: 76.984 ms avg
+Ping to google.com: 312.274 ms avg
+Difference: 235.29000000000002 ms (DNS overhead)
+
+===== 2026-09-26 11:57:02 =====
+Ping to 8.8.8.8: 57.189 ms avg
+Ping to google.com: 1103.524 ms avg
+Difference: 1046.3349999999998 ms (DNS overhead)
+
+===== 2026-09-26 11:59:29 =====
+Ping to 8.8.8.8: 72.158 ms avg
+Ping to google.com: 449.122 ms avg
+Difference: 376.964 ms (DNS overhead)
+
+===== 2026-09-26 11:59:42 =====
+Ping to 8.8.8.8: 63.226 ms avg
+Ping to google.com: 359.805 ms avg
+Difference: 296.579 ms (DNS overhead)
+
+===== 2026-09-26 11:59:56 =====
+Ping to 8.8.8.8: 87.045 ms avg
+Ping to google.com: 353.308 ms avg
+Difference: 266.263 ms (DNS overhead)
+
+===== 2026-09-26 12:00:10 =====
+Ping to 8.8.8.8: 568.771 ms avg
+Ping to google.com: 512.565 ms avg
+Difference: -56.205999999999904 ms (DNS overhead)
+
+===== 2026-09-26 12:00:25 =====
+Ping to 8.8.8.8: 95.805 ms avg
+Ping to google.com: 277.747 ms avg
+Difference: 181.942 ms (DNS overhead)
+
+===== 2026-09-26 12:00:39 =====
+Ping to 8.8.8.8: 73.391 ms avg
+Ping to google.com: 351.145 ms avg
+Difference: 277.75399999999996 ms (DNS overhead)
+
+===== 2026-09-26 12:00:52 =====
+Ping to 8.8.8.8: 53.855 ms avg
+Ping to google.com: 212.426 ms avg
+Difference: 158.571 ms (DNS overhead)
+
+===== 2026-09-26 12:01:06 =====
+Ping to 8.8.8.8: 138.0 ms avg
+Ping to google.com: 402.968 ms avg
+Difference: 264.968 ms (DNS overhead)
+
+===== 2026-09-26 12:01:20 =====
+Ping to 8.8.8.8: 89.277 ms avg
+Ping to google.com: 212.942 ms avg
+Difference: 123.665 ms (DNS overhead)
+
+===== 2026-09-26 12:01:33 =====
+Ping to 8.8.8.8: 80.67 ms avg
+Ping to google.com: 284.886 ms avg
+Difference: 204.216 ms (DNS overhead)
+
+===== 2026-09-26 12:39:38 =====
+Ping to 8.8.8.8: 57.587 ms
+Ping to google.com: 76.009 ms
+DNS overhead: 18.421999999999997 ms
+
+===== 2026-09-26 12:40:01 =====
+Ping to 8.8.8.8: 72.61 ms
+Ping to google.com: 61.938 ms
+DNS overhead: -10.671999999999997 ms
+
+===== 2026-09-26 12:40:19 =====
+Ping to 8.8.8.8: 60.548 ms
+Ping to google.com: 79.652 ms
+DNS overhead: 19.104 ms
+
+===== 2026-09-26 12:40:38 =====
+Ping to 8.8.8.8: 67.036 ms
+Ping to google.com: 64.981 ms
+DNS overhead: -2.055000000000007 ms
+
+===== 2026-09-26 12:40:56 =====
+Ping to 8.8.8.8: 301.829 ms
+Ping to google.com: 284.953 ms
+DNS overhead: -16.876000000000033 ms
+
+===== 2026-09-26 12:41:15 =====
+Ping to 8.8.8.8: 589.721 ms
+Ping to google.com: 993.967 ms
+DNS overhead: 404.246 ms
+
+===== 2026-09-26 12:41:35 =====
+Ping to 8.8.8.8: 496.429 ms
+Ping to google.com: 133.598 ms
+DNS overhead: -362.83099999999996 ms
+
+===== 2026-09-26 12:41:55 =====
+Ping to 8.8.8.8: 850.797 ms
+Ping to google.com: 426.243 ms
+DNS overhead: -424.55400000000003 ms
+
+===== 2026-09-26 12:42:14 =====
+Ping to 8.8.8.8: 856.886 ms
+Ping to google.com: 2976.824 ms
+DNS overhead: 2119.938 ms
+
+===== 2026-09-26 12:42:41 =====
+Ping to 8.8.8.8: 1508.807 ms
+Ping to google.com: 1340.425 ms
+DNS overhead: -168.38200000000006 ms
+
+===== 2026-09-26 12:43:04 =====
+Ping to 8.8.8.8: 636.905 ms
+Ping to google.com: 1411.145 ms
+DNS overhead: 774.24 ms
+
+===== 2026-11-27 09:22:28 =====
+Ping to 8.8.8.8: 62.15 ms
+Ping to google.com: 173.61 ms
+DNS overhead: 111.46000000000001 ms
+
+===== 2026-11-27 09:23:28 =====
+Ping to 8.8.8.8: 533.515 ms
+Ping to google.com: 171.353 ms
+DNS overhead: -362.162 ms
+
+===== 2026-11-27 09:23:48 =====
+Ping to 8.8.8.8: 540.149 ms
+Ping to google.com: 174.629 ms
+DNS overhead: -365.52 ms
+
+===== 2026-11-27 09:24:06 =====
+Ping to 8.8.8.8: 619.112 ms
+Ping to google.com: 166.195 ms
+DNS overhead: -452.917 ms
+
+===== 2026-11-27 09:24:25 =====
+Ping to 8.8.8.8: 60.516 ms
+Ping to google.com: 170.139 ms
+DNS overhead: 109.62300000000002 ms
+
+===== 2026-11-27 09:24:44 =====
+Ping to 8.8.8.8: 61.779 ms
+Ping to google.com: 181.012 ms
+DNS overhead: 119.233 ms
+
+===== 2026-11-27 09:25:02 =====
+Ping to 8.8.8.8: 56.664 ms
+Ping to google.com: 129.107 ms
+DNS overhead: 72.443 ms
+
+===== 2026-11-27 09:25:21 =====
+Ping to 8.8.8.8: 43.754 ms
+Ping to google.com: 130.009 ms
+DNS overhead: 86.255 ms
+
+===== 2026-11-27 09:25:40 =====
+Ping to 8.8.8.8: 42.52 ms
+Ping to google.com: 171.973 ms
+DNS overhead: 129.453 ms
+
+===== 2026-11-27 09:25:58 =====
+Ping to 8.8.8.8: 62.103 ms
+Ping to google.com: 168.634 ms
+DNS overhead: 106.53099999999998 ms
+
+===== 2026-11-27 09:26:17 =====
+Ping to 8.8.8.8: 60.765 ms
+Ping to google.com: 175.394 ms
+DNS overhead: 114.629 ms
+
+===== 2026-11-27 09:27:02 =====
+Ping to 8.8.8.8: 58.049 ms
+Ping to google.com: 178.963 ms
+DNS overhead: 120.91399999999999 ms
+

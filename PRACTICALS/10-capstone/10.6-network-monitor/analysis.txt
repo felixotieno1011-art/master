@@ -1,0 +1,45 @@
+===== NETWORK ANALYSIS REPORT =====
+Date: 2026-09-26
+Technician: Felix Otieno
+Client: Cyber Café (simulated)
+
+1. PING TO 8.8.8.8 (Google DNS server)
+   Average: 275.7 ms
+   Best: 53.9 ms
+   Worst: 1508.8 ms
+   → The network is unstable. It jumps between
+     fast (54 ms) and terrible (1.5 seconds).
+
+2. PING TO google.com
+   Average: 529.0 ms
+   Best: 61.9 ms
+   Worst: 2976.8 ms
+   → Much worse than 8.8.8.8. Sometimes it takes
+     almost 3 seconds to reach Google. Websites
+     would load extremely slowly.
+
+3. DNS OVERHEAD
+   Average: 253.3 ms
+   → This is the biggest problem. Looking up a
+     domain name takes 253 ms longer than pinging
+     a raw IP. That's the DNS slowdown.
+
+4. NETWORK STABILITY
+   Very erratic. Sometimes fast, sometimes broken.
+   This pattern suggests congestion at the ISP.
+
+5. WHEN IT HAPPENS
+   Around 12:40 PM the network was fine.
+   Around 12:41 PM it collapsed.
+   This may be a peak-hour problem.
+
+RECOMMENDATIONS
+1. Change DNS servers to Google (8.8.8.8) or
+   Cloudflare (1.1.1.1) at the router level.
+2. Report to Airtel with this data.
+3. Test again at different times (morning, evening)
+   to find the pattern.
+4. Consider a backup ISP if the problem continues.
+
+Signed: Felix Otieno
+Date: 2026-09-26

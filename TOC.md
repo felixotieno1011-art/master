@@ -156,7 +156,7 @@ Tick `[x]` when done. Track totals in PROGRESS.md.
 - [x] 10.3 REST API CRUD 📱
 - [x] 10.4 Real-Time Chat 📱
 - [x] 10.5 E-commerce Store 📱💻
-- [ ] 10.6 Network Monitor 📱
+- [x] 10.6 Network Monitor 📱
 - [ ] 10.7 Task Management SaaS 📱💻
 - [ ] 10.8 Deploy Everything 📱
 

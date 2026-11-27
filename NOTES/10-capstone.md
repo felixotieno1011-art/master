@@ -265,3 +265,63 @@ Proved the difference between HTTP (request/response) and WebSockets (persistent
 - 4.4 (JavaScript) — the client code.
 - 5.4 (Node.js) — the server code.
 - 12.15 (Web Hacking) — why origin validation matters.
+## Network Monitor — Upgrade
+
+### The Original (Pre-learning)
+Built `monitor.py` and `report.py` in the `~/learning` folder before starting the Master TOC.
+- Used `subprocess` to run `ping`.
+- Used Regex to parse the output.
+- Calculated DNS overhead (ping domain - ping IP).
+- Logged to a text file.
+
+### The Upgrade (Modern Python)
+Rewrote the monitor to use `httpx` instead of `ping`.
+- Uses a config list (`TARGETS`) instead of hardcoded IPs.
+- Measures real HTTP response time (not just ICMP ping).
+- Handles errors gracefully (timeouts, connection refused).
+- Saves data to `network_log.json` (machine-readable format).
+
+### The Test Run
+- **Google IP (8.8.8.8):** Failed (it's a DNS server, not a web server).
+- **Google Domain:** 1259ms (Status 301).
+- **My Portfolio:** 551ms (Status 200).
+
+### Lesson
+- Ping tests reachability. HTTP tests usability.
+- JSON is better than plain text for logs (easier to parse in dashboards).
+- Real monitoring requires handling failures (timeouts) gracefully.
+
+## 10.6 Network Monitor — Phase B DONE ✅
+
+Upgraded a pre-learning network monitor script to a modern Python tool.
+Learned the difference between ICMP ping and HTTP response time.
+
+### Core concepts
+- **Ping (ICMP):** Checks if a server is reachable. Does not mean the web server is working.
+- **HTTP GET:** Checks if the web app is actually serving pages.
+- **Latency:** The time it takes for a request to travel to the server and back.
+- **Status Codes:** 200 (OK), 301 (Redirect), 500 (Server Error).
+- **JSON Logging:** Saving data in a format machines can read (for dashboards).
+- **Error Handling:** Catching timeouts so the script doesn't crash.
+
+### The drill (what I actually did)
+- Reviewed the original `monitor.py` (using `subprocess` and `ping`).
+- Wrote `monitor_v2.py` using `httpx` and JSON logging.
+- Tested against Google IP, Google Domain, and my Portfolio.
+- Saw my portfolio respond in 551ms.
+
+### Things I saw
+- `8.8.8.8` doesn't respond to HTTP. It's a DNS server.
+- HTTP response time is more useful than ping time for web apps.
+- JSON logs are better for automation.
+
+### My own words (locked in)
+- Ping tells you if the server is awake. HTTP tells you if the app is working.
+- Logs should be JSON for machines, text for humans.
+- Always handle timeouts.
+
+### Connection to other topics
+- 2.9 (Network Troubleshooting) — the theory.
+- 7.12 (Monitoring & Logging) — the practice.
+- 12.20 (SIEM) — log analysis.
+- 11.4 (SRE) — reliability monitoring.
