@@ -208,3 +208,60 @@ Focused on the most critical part: secure payment processing and idempotency.
 - 6.2 (SQL) — the `UNIQUE` constraint.
 - 10.3 (REST API CRUD) — creating orders and products.
 - 12.15 (Web Hacking) — attackers can spam webhooks to cause double-charges.	
+
+## Real-Time Chat Drill — WebSockets
+
+### The Problem with HTTP
+HTTP is a request-response model. The client asks, the server answers, the connection closes. For a chat app, the client would have to constantly ask "Any new messages?" (Polling). This is slow and wastes battery/data.
+
+### The Solution: WebSockets
+A WebSocket is a persistent, two-way connection. The client opens the connection, and it stays open. The server can push data to the client instantly without the client asking.
+
+### The Drill (what I actually did)
+- Created `server.js` (Node.js + `ws` library).
+- Created `client.js`.
+- The client connected, sent a message ("Hello, server!"), and the server broadcasted it back instantly.
+
+### The Output
+- Server: `Client connected` → `Received: Hello, server!`
+- Client: `Welcome to the real-time chat!` → `User says: Hello, server!`
+
+### Lesson
+- HTTP = Letter (request → response → close).
+- WebSocket = Phone call (persistent, two-way).
+- Chat apps need WebSockets because messages must be instant.
+
+## 10.4 Real-Time Chat — Phase B DONE ✅
+
+Built a real-time WebSocket server and client in Node.js.
+Proved the difference between HTTP (request/response) and WebSockets (persistent connection).
+
+### Core concepts
+- **HTTP:** Request → Response → Close. (Short-lived).
+- **WebSocket:** Persistent, two-way connection. (Long-lived).
+- **Polling:** The bad way to do real-time (asking the server every second).
+- **WebSocket Handshake:** Starts as an HTTP request, then upgrades to a WebSocket connection.
+- **Broadcast:** Sending a message from one client to all connected clients.
+- **Cross-Site WebSocket Hijacking (CSWSH):** A security risk when WebSockets don't validate the origin.
+
+### The drill (what I actually did)
+- Wrote a Node.js server using the `ws` library.
+- Wrote a client that connects and sends a message.
+- Watched the server receive the message and broadcast it back instantly.
+
+### Things I saw
+- The connection stayed open after the first message.
+- The server could push data to the client without a new request.
+- The client and server communicated in real-time.
+
+### My own words (locked in)
+- HTTP waits for a request. WebSockets are instant.
+- WebSockets are a phone call; HTTP is a letter.
+- Chat apps need WebSockets because nobody wants to wait for a refresh.
+- Security matters: always validate the origin of a WebSocket connection.
+
+### Connection to other topics
+- 5.10 (WebSockets) — the theory.
+- 4.4 (JavaScript) — the client code.
+- 5.4 (Node.js) — the server code.
+- 12.15 (Web Hacking) — why origin validation matters.

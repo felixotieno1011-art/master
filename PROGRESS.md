@@ -2,10 +2,10 @@
 
 ## Overall
 - Total topics: 182
-- Completed: 177
-- Remaining: 5
+- Completed: 178
+- Remaining: 4
 - Progress: 97%
-- Last updated: 2026-11-25 21:06
+- Last updated: 2026-11-27 08:47
 
 ## By Part
 | Part | Title | Done | Total | % |
@@ -20,7 +20,7 @@
 | 7.5 | Systems | 8 | 8 | 100% |
 | 8 | Security | 11 | 11 | 100% |
 | 9 | Career | 12 | 12 | 100% |
-| 10 | Capstone | 4 | 8 | 50% |
+| 10 | Capstone | 5 | 8 | 62% |
 | 11 | Specialization | 7 | 8 | 87% |
 | 12 | Cybersecurity | 46 | 46 | 100% |
 
