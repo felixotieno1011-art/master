@@ -50,3 +50,17 @@ This ensures the database treats the input strictly as data, never as executable
 · CWE-89: Improper Neutralization of Special Elements used in an SQL Command
 
 ```
+## Security Portfolio Drill
+
+### The Goal
+Create a professional vulnerability report that proves I can find, exploit, and document a security flaw.
+
+### What I did
+- Used the DVWA lab from 12.41.
+- Executed a SQL injection (`1' OR '1'='1`) to dump the users table.
+- Analyzed the vulnerable PHP code.
+- Wrote a report with: Summary, Severity, Steps to Reproduce, Evidence, Root Cause, and Remediation.
+
+### Lesson
+- A security portfolio is not a list of tools. It is a list of proof.
+- The report is more important than the exploit.

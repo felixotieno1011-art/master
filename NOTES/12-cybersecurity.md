@@ -2782,3 +2782,50 @@ Learned the difference between high-value vendor certs and low-value fluff.
 - 9.8 (Interview Prep) — talking about what you learned in them.
 - 12.44 (Bug Bounty) — real-world proof > certificates.
 - 9.5 (Portfolio) — the live proof.
+
+## Security Portfolio Drill
+
+### The Goal
+Create a professional vulnerability report that proves I can find, exploit, and document a security flaw.
+
+### What I did
+- Used the DVWA lab from 12.41.
+- Executed a SQL injection (`1' OR '1'='1`) to dump the users table.
+- Analyzed the vulnerable PHP code.
+- Wrote a report with: Summary, Severity, Steps to Reproduce, Evidence, Root Cause, and Remediation.
+
+### Lesson
+- A security portfolio is not a list of tools. It is a list of proof.
+- The report is more important than the exploit.
+- A well-written report shows you understand the vulnerability, not just the payload.
+## 12.46 Security Portfolio — Phase B DONE ✅
+
+Created a professional vulnerability report for the DVWA SQL injection.
+Learned that documentation is just as important as exploitation.
+
+### Core concepts
+- **Security Portfolio:** A collection of write-ups, reports, and proof-of-concept exploits.
+- **Vulnerability Report:** A structured document (Summary, Severity, Steps, Evidence, Root Cause, Remediation).
+- **Proof over Tools:** A report is stronger than a screenshot.
+- **Remediation:** The fix (prepared statements, input validation).
+- **CVSS:** The scoring system for vulnerabilities (High = 8.8).
+
+### The drill (what I actually did)
+- Wrote `writeup-01-sqli.md` with the full report from the DVWA lab.
+- Included the payload, the expected vs. actual behavior, the vulnerable PHP code, and the fix.
+
+### Things I saw
+- A screenshot can be faked. A report cannot.
+- Documenting the root cause proves you understand the bug.
+- The remediation section proves you can fix it, not just break it.
+
+### My own words (locked in)
+- A report shows you did it and know how to document.
+- Proof of impact > screenshot of a hack.
+- Remediation is the most important part of the report.
+
+### Connection to other topics
+- 12.41 (Hacking Lab) — where I found the bug.
+- 12.15 (Web Hacking) — the theory of SQLi.
+- 12.40 (Reporting) — how to write it.
+- 12.44 (Bug Bounty) — the real-world application.
