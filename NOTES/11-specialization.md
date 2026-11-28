@@ -438,3 +438,64 @@ Learned the difference between physical network engineering and cloud networking
 - 11.2 (Cloud Engineer) — the virtual side.
 - 12.23 (Firewall Rules) — the security side.
 - 12.21 (IDS/IPS) — network monitoring.
+
+## Network Automation Drill — Bulk Router Updates
+
+### The Problem
+Manually updating the password on 500 routers would take days, cause typos, and risk locking engineers out of critical infrastructure.
+
+### The Solution
+A Python script that loops through a list of routers and applies the configuration automatically.
+
+### The Script (`automate_network.py`)
+- Defines a list of routers (hostname + IP).
+- Defines a `for` loop that calls `update_password(router)` for each one.
+- Simulates the SSH connection with `time.sleep(1)`.
+- Calculates total execution time.
+
+### The Output
+- All 4 routers updated in 4.0 seconds.
+- If we had 500 routers, it would be 500 seconds (~8 minutes).
+
+### Lesson
+- Manual network changes are slow and dangerous.
+- Automation ensures every device is updated exactly the same way.
+- A `for` loop is the most powerful tool in network automation.
+- In production, you would use Netmiko or Ansible instead of `time.sleep()`.
+
+## 11.8 Network Automation Specialist — Phase B DONE ✅
+
+Built a Python script to automate bulk router configuration changes.
+Proved why automation is safer and faster than manual network engineering.
+
+### Core concepts
+- **Network Automation:** Using code to configure, manage, and monitor network devices.
+- **The `for` loop:** The core tool that applies the same change to multiple devices.
+- **Netmiko:** A Python library for SSHing into routers (Cisco, Juniper).
+- **NAPALM:** A multi-vendor library for network automation.
+- **Ansible:** A configuration management tool that can automate networks without writing Python.
+- **Idempotency:** Running the script twice should produce the same result (it shouldn't break anything).
+
+### The drill (what I actually did)
+- Wrote `automate_network.py` with a list of 4 routers.
+- Used a `for` loop to call `update_password()` on each one.
+- Simulated the SSH connection with `time.sleep(1)`.
+- Saw all 4 routers updated in 4.0 seconds.
+
+### Things I saw
+- A script can update 500 routers without getting tired.
+- A manual process would take days and risk human error.
+- A `for` loop ensures no router is skipped.
+
+### My own words (locked in)
+- Manual takes days and you might make a mistake. Automation takes minutes and is exact.
+- A `for` loop selects all required devices.
+- Netmiko and Ansible are the real-world tools.
+- Automation is the future of networking.
+
+### Connection to other topics
+- 2.15 (Network Automation) — the theory.
+- 7.15 (Ansible) — the tool.
+- 11.6 (Network Engineer) — the role.
+- 11.1 (DevOps) — the automation mindset.
+- 11.2 (Cloud) — the virtual network automation (MiniAWS).

@@ -168,7 +168,7 @@ Tick `[x]` when done. Track totals in PROGRESS.md.
 - [x] 11.5 Fullstack Engineer 📱
 - [x] 11.6 Network Engineer 📱💻
 - [x] 11.7 Final Project 📱
-- [ ] 11.8 Network Automation Specialist Path 📱
+- [x] 11.8 Network Automation Specialist Path 📱
 
 ====================================================
 🔐 PHASE 2 — CYBERSECURITY & ETHICAL HACKING
