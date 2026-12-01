@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Felix Otieno — Resume</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
+    line-height: 1.5;
+    background: #ffffff;
+    padding: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  header { border-bottom: 2px solid #1a1a1a; padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { font-size: 32px; letter-spacing: 1px; margin-bottom: 4px; }
+  .subtitle { font-size: 12px; font-weight: 700; color: #555; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 8px; }
+  .contact-info { font-size: 14px; color: #555; display: flex; flex-wrap: wrap; gap: 12px; }
+  .contact-info a { color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #ccc; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 1.5px; color: #1a1a1a; margin-top: 24px; margin-bottom: 12px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+  p { font-size: 14px; margin-bottom: 6px; }
+  
+  ul { padding-left: 20px; margin-bottom: 10px; }
+  ul li { font-size: 14px; margin-bottom: 6px; display: list-item; }
+  
+  .project { margin-bottom: 16px; }
+  .project h3 { font-size: 15px; margin-bottom: 2px; }
+  .project .tech { font-size: 12px; color: #666; font-style: italic; margin-bottom: 4px; }
+  .project ul { margin-top: 4px; margin-bottom: 0; }
+  .project li { margin-bottom: 2px; }
+  
+  @media print {
+    body { padding: 0; }
+    a { border-bottom: none; }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>FELIX OTIENO</h1>
+    <div class="subtitle">Backend Development | DevOps | Cybersecurity</div>
+    <div class="contact-info">
+      <span>Nairobi, Kenya</span>
+      <a href="tel:+254759171461">+254 759 171 461</a>
+      <a href="mailto:felixotieno1011@gmail.com">felixotieno1011@gmail.com</a>
+      <a href="https://github.com/felixotieno1011-art">github.com/felixotieno1011-art</a>
+      <a href="https://felix-portfolio-felix-933a.vercel.app">felix-portfolio-felix-933a.vercel.app</a>
+    </div>
+  </header>
+
+  <h2>Professional Profile</h2>
+  <p>Backend development, DevOps and cybersecurity practitioner with hands-on experience building backend services, security-focused applications and automated infrastructure. Uses Python, FastAPI, Node.js, PostgreSQL, Redis, Docker and Ansible across projects involving secure APIs, CI/CD workflows, SIEM monitoring and honeypot deployment. Interested in junior opportunities in backend development, DevOps engineering and cybersecurity.</p>
+
+  <h2>Technical Skills</h2>
+  <ul>
+    <li><strong>Backend & Programming:</strong> Python, FastAPI, Flask, Node.js, Express.js, JavaScript, SQL, PostgreSQL, Redis, SQLite.</li>
+    <li><strong>DevOps & Infrastructure:</strong> Docker, Ansible, GitHub Actions, CI/CD, Infrastructure as Code.</li>
+    <li><strong>Security:</strong> JWT authentication, Web Application Firewalls (WAF), rate limiting, cryptography, OWASP Top 10, SIEM, incident-response concepts.</li>
+    <li><strong>Frontend & Tools:</strong> React, HTML, CSS, Tailwind CSS (basic), Bash, Git, GitHub.</li>
+  </ul>
+
+  <h2>Selected Projects</h2>
+
+  <div class="project">
+    <h3>Felpesa — Digital Wallet Application</h3>
+    <div class="tech">FastAPI, PostgreSQL, Redis, React, TypeScript, Docker</div>
+    <ul>
+      <li>Built a digital wallet covering wallets, transfers, M-Pesa integration, airtime, transaction PINs and a double-entry ledger.</li>
+      <li>Implemented idempotency keys, row locking to prevent double-spends, and M-Pesa Daraja callback verification.</li>
+      <li>110 passing tests.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>FelChat — AI Security Assistant</h3>
+    <div class="tech">FastAPI, PostgreSQL, pgvector, Redis, Groq</div>
+    <ul>
+      <li>Built live chat, CVE search using a database of 500+ CVEs, AI log analysis, prompt-injection defences and JWT authentication.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>Zero-Trust API Gateway</h3>
+    <div class="tech">Node.js, Redis, JWT, GitHub Actions</div>
+    <ul>
+      <li>Built a reverse proxy to secure backend microservices with JWT authentication, a custom WAF and Redis-backed rate limiting.</li>
+      <li>69 passing tests via GitHub Actions CI pipeline.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>DevSecOps Honeypot Factory</h3>
+    <div class="tech">Cowrie, Ansible, Docker, GitHub Actions</div>
+    <ul>
+      <li>Developed an Infrastructure-as-Code workflow to deploy a Cowrie SSH honeypot and automate analysis of honeypot logs.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>Cloud-Native SIEM</h3>
+    <div class="tech">Python, FastAPI, PostgreSQL, Redis, React</div>
+    <ul>
+      <li>Designed a SIEM system with WebSocket streaming for system metrics and authentication logs, real-time detection rules and a React security-alert dashboard.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <h3>Recon Platform</h3>
+    <div class="tech">Starlette, Redis, arq, React, SQLite</div>
+    <ul>
+      <li>Automated vulnerability scanner with strict scope enforcement via allowlist.</li>
+      <li>24 passing tests.</li>
+    </ul>
+  </div>
+
+  <h2>Open-Source Contributions</h2>
+  <ul>
+    <li><strong>datayoga-io/tracemodel (Python library):</strong> Authored the official CONTRIBUTING.md guide covering development setup, testing, documentation standards and licensing. Contribution merged into the main branch as PR #49.</li>
+  </ul>
+
+  <h2>Certifications</h2>
+  <ul>
+    <li>Junior Cybersecurity Analyst Career Path — Cisco Networking Academy</li>
+    <li>Introduction to Cybersecurity — Cisco Networking Academy</li>
+    <li>Artificial Intelligence Fundamentals — IBM SkillsBuild</li>
+  </ul>
+
+  <h2>Key Achievements</h2>
+  <ul>
+    <li>Built a digital wallet (Felpesa) with a double-entry ledger and M-Pesa integration, passing 110 automated tests.</li>
+    <li>Contributed the official <code>CONTRIBUTING.md</code> to the <code>datayoga-io/tracemodel</code> Python library (merged as PR #49).</li>
+    <li>Engineered a Zero-Trust API Gateway with 69 passing tests and a custom WAF.</li>
+  </ul>
+
+</body>
+</html>
