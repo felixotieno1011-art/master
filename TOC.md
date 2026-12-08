@@ -158,7 +158,7 @@ Tick `[x]` when done. Track totals in PROGRESS.md.
 - [x] 10.5 E-commerce Store 📱💻
 - [x] 10.6 Network Monitor 📱
 - [ ] 10.7 Task Management SaaS 📱💻
-- [ ] 10.8 Deploy Everything 📱
+- [x] 10.8 Deploy Everything 📱
 
 ## Part 11 — Specialization
 - [x] 11.1 DevOps Engineer 📱💻

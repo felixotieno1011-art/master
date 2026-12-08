@@ -22,3 +22,5 @@ PRACTICALS/02-networking/**/*.log
 *.db
 terraform-test/.terraform/
 terraform-test/*.tfstate*
+.vercel
+.env*

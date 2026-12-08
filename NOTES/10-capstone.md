@@ -325,3 +325,63 @@ Learned the difference between ICMP ping and HTTP response time.
 - 7.12 (Monitoring & Logging) — the practice.
 - 12.20 (SIEM) — log analysis.
 - 11.4 (SRE) — reliability monitoring.
+## Deploy Everything — The Final Deployment
+
+### The Goal
+Put all major projects on the live internet.
+
+### What I Deployed
+1. **Portfolio Site:** Live on Vercel.
+2. **Blog with Auth:** Live on Vercel (with Postgres and Node.js backend).
+3. **FelChat Backend:** Live on Render (fixed the memory issue by offloading embeddings to Hugging Face API).
+4. **FelChat Android APK:** Built the APK and uploaded it as a GitHub Release (v1.0).
+
+### The APK Release
+- Used `gh release create` to publish the APK.
+- URL: `https://github.com/felixotieno1011-art/felchat/releases/tag/v1.0`
+- Why Releases? Repos are for source code. Releases are for compiled binaries that users can download.
+
+### The Live FelChat URL
+- `https://felchat-1.onrender.com/`
+- Works on mobile browser and inside the APK.
+
+### Lesson
+- Deployment is the final step of development. If it's not live, it's not real.
+- GitHub Releases are the professional way to distribute software.
+- Memory limits (512MB) can be bypassed by offloading heavy compute to external APIs.
+
+## 10.8 Deploy Everything — Phase B DONE ✅
+
+Deployed the final pieces of the portfolio: the FelChat backend and the Android APK.
+Completed the "Deploy Everything" capstone.
+
+### Core concepts
+- **Deployment:** Taking code from a local machine and making it available to the public internet.
+- **GitHub Releases:** A feature for distributing compiled binaries (like APKs, .exe, .zip) without cluttering the source code.
+- **Memory Limits:** Free tiers (like Render's 512MB) can crash on AI models. Solution: offload heavy compute (embeddings) to an external API.
+- **APK Wrapping:** Wrapping a web app into an Android APK allows users to install it like a native app.
+- **Live URL:** The final proof that a project works.
+
+### The drill (what I actually did)
+- Deployed FelChat to Render using the Hugging Face API for embeddings.
+- Built the FelChat Android APK.
+- Created a GitHub Release (v1.0) for the APK.
+- Added the live URL and download link to the portfolio.
+
+### Things I saw
+- The APK is just a wrapper around the live web app.
+- GitHub Releases are better than putting binaries in the repo.
+- Offloading compute to an API saved the deployment.
+
+### My own words (locked in)
+- Repos are for source code, releases are for compiled binaries.
+- If it's not live, it's not real.
+- Use APIs to bypass memory limits.
+- Deploy everything.
+
+### Connection to other topics
+- 7.4 (Hosting) — the platforms used.
+- 7.8 (CI/CD) — deployment pipelines.
+- 10.1 (Portfolio) — the first deployment.
+- 10.2 (Blog) — the fullstack deployment.
+- 11.4 (SRE) — uptime and monitoring.
